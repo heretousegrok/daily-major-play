@@ -6,9 +6,9 @@
   <title>Daily Major: a daily golf game</title>
   <meta name="robots" content="noindex" />
   <meta name="description" content="Daily Major — one daily golf hole. Drag back, let go. Same hole for everyone." />
-  <script type="module" crossorigin src="/daily-major-play/assets/index-BFDmzuEL.js"></script>
+  <script type="module" crossorigin src="/daily-major-play/assets/index-aLxc-nhF.js"></script>
   <link rel="modulepreload" crossorigin href="/daily-major-play/assets/three-C_98WNAs.js">
-  <link rel="stylesheet" crossorigin href="/daily-major-play/assets/index-BSutMe6e.css">
+  <link rel="stylesheet" crossorigin href="/daily-major-play/assets/index-Cpa7GTR1.css">
 </head>
 <body>
   <div id="app"></div>
@@ -19,6 +19,7 @@
     <div class="row"><span class="chip club"><button id="h-club-up" class="nudge" title="Longer club ([)" aria-label="Longer club">&#x2039;</button><i id="h-lie" class="lie" aria-label="Lie"></i><span id="h-club"></span><button id="h-club-down" class="nudge" title="Shorter club (])" aria-label="Shorter club">&#x203A;</button></span>
       <button id="h-spin" class="chip ball-badge" title="Spin (tap for pad)" aria-label="Spin"><span class="ball-face mini" aria-hidden="true"><canvas id="h-spin-tex" width="64" height="64"></canvas><i id="h-spin-dot" class="spin-dot"></i></span></button></div>
   </div>
+  <div id="h-hole" class="hole-card" aria-live="polite"><b id="h-card"></b><span id="h-name"></span><i id="h-caddie"></i></div>
   <button id="h-mute" class="corner" title="Sound on/off (M)" aria-label="Sound">&#x1F507;</button>
   <div id="spin-pad" class="hidden" aria-hidden="true">
     <div class="ball-face spin-face" id="spin-face">
@@ -37,6 +38,7 @@
   <div id="hint" class="glass">Drag back anywhere, let go to hit. Ease back to the start to cancel.</div>
   <div id="card" class="glass hidden">
     <div id="card-word"></div>
+    <div id="card-arch" class="arch"></div>
     <pre id="card-text"></pre>
     <div class="row"><button id="card-copy" class="btn">Copy result</button><button id="card-again" class="btn ghost">Practice again</button></div>
     <div id="card-note"></div>
