@@ -317,7 +317,7 @@ float vnoise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
   float mown = 1. - step(1.5, vLie);
   float edgeN = (vnoise(vW.xz * 1.5) - .5) * .55 + (vnoise(vW.xz * 4.8) - .5) * .22;
   float w = smoothstep(-.75, .75, vFw + edgeN);
-  vec3 fwCol = vec3(.373, .827, .553), rgCol = vec3(.224, .584, .439);
+  vec3 fwCol = vec3(.373, .827, .553), rgCol = vec3(.361, .416, .235);
   vec3 soft = mix(rgCol, fwCol, w);
   float shade = dot(diffuseColor.rgb, vec3(.3, .5, .2)) / max(dot(soft, vec3(.3, .5, .2)), .04);
   float nearEdge = 1. - smoothstep(.5, 1.5, abs(vFw));
